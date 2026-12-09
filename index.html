@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classy Carry | Stylish Bags for Every Day</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf7;
+    color: #342b29;
+}
+
+header {
+    background: #754c45;
+    color: white;
+    padding: 25px 7%;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 5px;
+}
+
+header p {
+    margin-top: 8px;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+nav {
+    background: #f1e4dc;
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #543b34;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a56e5c;
+}
+
+.cart-count {
+    background: #754c45;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(90deg, rgba(35,25,22,.65), rgba(35,25,22,.05)),
+    url("https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=1600")
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 50px 9%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #754c45;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 3px;
+}
+
+.btn:hover {
+    background: #54352e;
+}
+
+.section {
+    padding: 55px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #806e66;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.category {
+    background: #f1e4dc;
+    padding: 23px 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.category:hover {
+    background: #dfc4b6;
+    transform: translateY(-4px);
+}
+
+.category h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.shop-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.shop-controls input,
+.shop-controls select {
+    padding: 12px;
+    border: 1px solid #d6c4ba;
+    background: white;
+    min-width: 200px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #eee4df;
+    padding-bottom: 18px;
+    text-align: center;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 15px 5px 8px;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.product-card p {
+    margin: 7px;
+    color: #806e66;
+    font-size: 14px;
+}
+
+.price {
+    color: #754c45 !important;
+    font-size: 17px !important;
+    font-weight: bold;
+}
+
+.product-card button {
+    margin-top: 10px;
+}
+
+.about {
+    background: #f1e4dc;
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #5f4c44;
+}
+
+.cart-section {
+    padding: 55px 7%;
+}
+
+.cart-section h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5d8d0;
+}
+
+.cart-item button {
+    padding: 5px 10px;
+}
+
+.cart-total {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+footer {
+    background: #754c45;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 38px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .about {
+        padding: 45px 8%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CLASSY CARRY</h1>
+    <p>CARRY YOUR STYLE, EVERY DAY.</p>
+</header>
+
+<nav>
+    <a href="#home">HOME</a>
+    <a href="#categories">CATEGORIES</a>
+    <a href="#shop">SHOP</a>
+    <a href="#about">OUR STORY</a>
+    <a href="#contact">CONTACT</a>
+    <a href="#cart">CART <span class="cart-count" id="cartCount">0</span></a>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Style That Goes Everywhere</h2>
+        <p>Discover trendy, elegant and affordable bags designed to complement your everyday look.</p>
+        <a href="#shop" class="btn">EXPLORE COLLECTION</a>
+    </div>
+</section>
+
+<section class="section" id="categories">
+    <div class="section-title">
+        <h2>Shop By Category</h2>
+        <p>Find the perfect bag for every occasion.</p>
+    </div>
+
+    <div class="categories">
+        <div class="category" onclick="filterCategory('Tote Bags')"><h3>Tote Bags</h3></div>
+        <div class="category" onclick="filterCategory('Shoulder Bags')"><h3>Shoulder Bags</h3></div>
+        <div class="category" onclick="filterCategory('Crossbody Bags')"><h3>Crossbody Bags</h3></div>
+        <div class="category" onclick="filterCategory('Handbags')"><h3>Handbags</h3></div>
+        <div class="category" onclick="filterCategory('Clutches')"><h3>Clutches</h3></div>
+        <div class="category" onclick="filterCategory('Wallets')"><h3>Wallets</h3></div>
+        <div class="category" onclick="filterCategory('Laptop Bags')"><h3>Laptop Bags</h3></div>
+    </div>
+</section>
+
+<section class="section" id="shop">
+    <div class="section-title">
+        <h2>Our Collection</h2>
+        <p>Beautiful bags. Affordable prices. Timeless style.</p>
+    </div>
+
+    <div class="shop-controls">
+        <input type="text" id="search" placeholder="Search for bags..." oninput="displayProducts()">
+
+        <select id="categoryFilter" onchange="displayProducts()">
+            <option value="All">All Categories</option>
+            <option value="Tote Bags">Tote Bags</option>
+            <option value="Shoulder Bags">Shoulder Bags</option>
+            <option value="Crossbody Bags">Crossbody Bags</option>
+            <option value="Handbags">Handbags</option>
+            <option value="Clutches">Clutches</option>
+            <option value="Wallets">Wallets</option>
+            <option value="Laptop Bags">Laptop Bags</option>
+        </select>
+    </div>
+
+    <div class="products" id="productList"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Our Story</h2>
+    <p>
+        Classy Carry started with a simple idea: every woman deserves a stylish
+        bag that fits her personality, lifestyle and budget.
+        We bring together fashion, comfort and practicality through a collection
+        of trendy bags for everyday use and special occasions.
+        From casual totes to elegant clutches, we believe that the right bag
+        makes every outfit more special.
+    </p>
+    <br>
+    <h3>Classy Looks. Everyday Prices.</h3>
+</section>
+
+<section class="cart-section" id="cart">
+    <h2>Your Shopping Cart</h2>
+    <div id="cartItems">Your cart is currently empty.</div>
+    <div class="cart-total" id="cartTotal">Total: PKR 0</div>
+    <br>
+    <button class="btn" onclick="checkout()">Proceed to Checkout</button>
+</section>
+
+<section class="section" id="contact" style="text-align:center">
+    <div class="section-title">
+        <h2>Get In Touch</h2>
+        <p>We would love to hear from you!</p>
+    </div>
+    <p>Email: hello@classycarry.com</p>
+    <p>Instagram: @classycarry</p>
+    <p>Pakistan | Affordable Fashion</p>
+</section>
+
+<footer>
+    <h2>CLASSY CARRY</h2>
+    <p>Carry Your Style, Every Day.</p>
+    <p>© 2026 Classy Carry. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const products = [
+{
+name:"Everyday Tote Bag",
+category:"Tote Bags",
+price:1800,
+color:"Beige",
+image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600"
+},
+{
+name:"Classic Shoulder Bag",
+category:"Shoulder Bags",
+price:2500,
+color:"Brown",
+image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+},
+{
+name:"Chic Crossbody Bag",
+category:"Crossbody Bags",
+price:2200,
+color:"Black",
+image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
+},
+{
+name:"Elegant Evening Clutch",
+category:"Clutches",
+price:1500,
+color:"Cream",
+image:"https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600"
+},
+{
+name:"Mini Everyday Wallet",
+category:"Wallets",
+price:950,
+color:"Pink",
+image:"https://images.unsplash.com/photo-1627123424574-724758594e93?w=600"
+},
+{
+name:"Professional Laptop Bag",
+category:"Laptop Bags",
+price:3200,
+color:"Black",
+image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+},
+{
+name:"Trendy Handbag",
+category:"Handbags",
+price:2800,
+color:"Brown",
+image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+},
+{
+name:"Party Wear Clutch",
+category:"Clutches",
+price:1900,
+color:"Gold",
+image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600"
+},
+{
+name:"Casual Canvas Tote",
+category:"Tote Bags",
+price:1600,
+color:"White",
+image:"https://images.unsplash.com/photo-1544816155-12df9643f363?w=600"
+},
+{
+name:"Mini Crossbody Bag",
+category:"Crossbody Bags",
+price:2100,
+color:"Pink",
+image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+},
+{
+name:"Office Shoulder Bag",
+category:"Shoulder Bags",
+price:2900,
+color:"Black",
+image:"https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600"
+},
+{
+name:"Travel Tote Bag",
+category:"Tote Bags",
+price:2400,
+color:"Brown",
+image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+}
+];
+
+let cart = [];
+
+function displayProducts() {
+    const search = document.getElementById("search").value.toLowerCase();
+    const category = document.getElementById("categoryFilter").value;
+
+    const filtered = products.filter(p =>
+        p.name.toLowerCase().includes(search) &&
+        (category === "All" || p.category === category)
+    );
+
+    document.getElementById("productList").innerHTML =
+        filtered.length ? filtered.map(p => `
+        <div class="product-card">
+            <img src="${p.image}" alt="${p.name}">
+            <h3>${p.name}</h3>
+            <p>${p.category} | ${p.color}</p>
+            <p class="price">PKR ${p.price.toLocaleString()}</p>
+            <button class="btn" onclick="addToCart('${p.name}')">
+                Add to Cart
+            </button>
+        </div>
+        `).join("") : "<p>No products found.</p>";
+}
+
+function filterCategory(category) {
+    document.getElementById("categoryFilter").value = category;
+    displayProducts();
+    document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+}
+
+function addToCart(name) {
+    const product = products.find(p => p.name === name);
+    const existing = cart.find(p => p.name === name);
+
+    if(existing) {
+        existing.quantity++;
+    } else {
+        cart.push({...product, quantity:1});
+    }
+
+    updateCart();
+}
+
+function changeQuantity(name, amount) {
+    const item = cart.find(p => p.name === name);
+    if(!item) return;
+
+    item.quantity += amount;
+
+    if(item.quantity <= 0) {
+        cart = cart.filter(p => p.name !== name);
+    }
+
+    updateCart();
+}
+
+function updateCart() {
+    const cartItems = document.getElementById("cartItems");
+
+    document.getElementById("cartCount").innerText =
+        cart.reduce((sum,p) => sum + p.quantity, 0);
+
+    if(cart.length === 0) {
+        cartItems.innerHTML = "Your cart is currently empty.";
+    } else {
+        cartItems.innerHTML = cart.map(p => `
+            <div class="cart-item">
+                <span>${p.name}</span>
+                <span>
+                    <button onclick="changeQuantity('${p.name}',-1)">-</button>
+                    ${p.quantity}
+                    <button onclick="changeQuantity('${p.name}',1)">+</button>
+                </span>
+                <strong>PKR ${(p.price*p.quantity).toLocaleString()}</strong>
+            </div>
+        `).join("");
+    }
+
+    const total = cart.reduce((sum,p) => sum + p.price*p.quantity, 0);
+
+    document.getElementById("cartTotal").innerText =
+        "Total: PKR " + total.toLocaleString();
+}
+
+function checkout() {
+    if(cart.length === 0) {
+        alert("Your cart is empty! Please add products first.");
+        return;
+    }
+
+    alert("Demo Checkout! Your total is PKR " +
+        cart.reduce((sum,p) => sum + p.price*p.quantity, 0).toLocaleString() +
+        ". Real payment processing is not connected.");
+}
+
+displayProducts();
+
+</script>
+
+</body>
+</html>
